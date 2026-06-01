@@ -1,0 +1,11 @@
+{
+  "distances_mm":   [0, 200, 300, 450, 600, 900, 1200],
+  "deflections_mm": [0, -1.2, -2.1, -3.5, -5.2, -8.0, -11.5],
+  "H1_mm": 8.80,
+  "H2_mm": 6.06,
+  "elastic_moduli": [
+    { "label": "E1", "value_mpa": 200000 },
+    { "label": "E2", "value_mpa": 30000  },
+    { "label": "E3", "value_mpa": 10000  }
+  ]
+}
